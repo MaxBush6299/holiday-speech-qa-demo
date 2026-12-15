@@ -1,0 +1,21 @@
+# Secrets & local environment
+.env
+.env.local
+.env.*.local
+
+# Dependencies & OS noise
+node_modules/
+.DS_Store
+Thumbs.db
+
+# Intermediate / backup renders (keep only locked final assets)
+media/clips/
+media/audit/
+media/storyboard/
+media/stems/
+media/podcast/cells/
+media/podcast/*.wav
+media/podcast/ui-*.png
+media/podcast/preview-*.png
+media/holiday-dig-out-*.mp4
+media/extracted-soundtrack-*.wav

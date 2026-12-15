@@ -1,0 +1,79 @@
+{
+  "durationSeconds": 57.86,
+  "noisyStartMs": 29479,
+  "noisyEndMs": 56963,
+  "turns": [
+    {
+      "id": "t1",
+      "character": "Maya",
+      "speakerId": "maya",
+      "startMs": 850,
+      "endMs": 7426,
+      "ambience": "studio-clean",
+      "text": "Welcome back to the Holiday Check-In! Quick honesty round\u2014how's everyone's holiday prep actually going this week?"
+    },
+    {
+      "id": "t2",
+      "character": "Ben",
+      "speakerId": "ben",
+      "startMs": 8006,
+      "endMs": 14766,
+      "ambience": "studio-clean",
+      "text": "Honestly? Terrible. I bought wrapping paper yesterday, lost the tape, and now I'm just considering gift bags for everyone."
+    },
+    {
+      "id": "t3",
+      "character": "Maya",
+      "speakerId": "maya",
+      "startMs": 15346,
+      "endMs": 21383,
+      "ambience": "studio-clean",
+      "text": "Honestly, gift bags are underrated. Priya, tell me you're at least keeping it together over there?"
+    },
+    {
+      "id": "t4",
+      "character": "Priya",
+      "speakerId": "priya",
+      "startMs": 21963,
+      "endMs": 28899,
+      "ambience": "studio-clean",
+      "text": "Oh, barely. My oven decided to quit last night, so Christmas dinner might be slow-cooker chili and a lot of confidence."
+    },
+    {
+      "id": "t5",
+      "character": "Luis",
+      "speakerId": "luis",
+      "startMs": 29479,
+      "endMs": 36514,
+      "ambience": "holiday-market",
+      "text": "Hey everyone, calling in live from the downtown market! It's freezing out here, and the line for hot cider is already around the block."
+    },
+    {
+      "id": "t6",
+      "character": "Ben",
+      "speakerId": "ben",
+      "startMs": 37094,
+      "endMs": 42850,
+      "ambience": "holiday-market",
+      "text": "Wait, Luis\u2014if you're already in line, can you grab me a spiced cider? I'll pay you back when you thaw out."
+    },
+    {
+      "id": "t7",
+      "character": "Priya",
+      "speakerId": "priya",
+      "startMs": 43430,
+      "endMs": 49467,
+      "ambience": "holiday-market",
+      "text": "Forget cider, grab a spare turkey if they have one! My relatives arrive in three hours."
+    },
+    {
+      "id": "t8",
+      "character": "Luis",
+      "speakerId": "luis",
+      "startMs": 50047,
+      "endMs": 56963,
+      "ambience": "holiday-market",
+      "text": "No turkeys out here, Priya, just roasted chestnuts and carolers\u2014I'll bring a bag to save dinner!"
+    }
+  ]
+}

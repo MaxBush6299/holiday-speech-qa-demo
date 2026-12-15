@@ -1,0 +1,389 @@
+{
+  "manifest": {
+    "schemaVersion": "1.0",
+    "assetMode": "authentic",
+    "fixtureNotice": null,
+    "video": {
+      "path": "media/holiday-dig-out.mp4",
+      "present": true,
+      "sha256": "540742f57ffacefadd786349525ee6e9866af10a17c5539a723a971809cfcee3",
+      "visualTool": "MAI-Image-2.7-Flash + Fal-Kling-V3-Pro (4-Cell Live Podcast)",
+      "durationSeconds": 57.86
+    },
+    "extractedAudio": {
+      "path": "media/extracted-soundtrack.wav",
+      "format": "WAV PCM 16-bit mono 16kHz",
+      "sha256": "84ca110caf1cfa29e0e68702037858be75e42dcb95b8e5e2fcb171ce78eb6923",
+      "extractionCommand": "ffmpeg -y -i media/holiday-dig-out.mp4 -vn -ac 1 -ar 16000 -c:a pcm_s16le media/extracted-soundtrack.wav"
+    },
+    "runs": {
+      "diarizationOff": {
+        "label": "Run A — Diarization Off",
+        "file": "evidence/capture-diarization-off.json",
+        "isFixture": false,
+        "model": "MAI-Transcribe-2",
+        "enhancedModeEnabled": true,
+        "diarizationEnabled": false,
+        "apiVersion": "2025-10-15",
+        "captureDate": "2026-12-14T22:15:39.508Z",
+        "submittedAudioSha256": "84ca110caf1cfa29e0e68702037858be75e42dcb95b8e5e2fcb171ce78eb6923"
+      },
+      "diarizationOn": {
+        "label": "Run B — Diarization On",
+        "file": "evidence/capture-diarization-on.json",
+        "isFixture": false,
+        "model": "MAI-Transcribe-2",
+        "enhancedModeEnabled": true,
+        "diarizationEnabled": true,
+        "apiVersion": "2025-10-15",
+        "captureDate": "2026-12-14T22:15:41.721Z",
+        "submittedAudioSha256": "84ca110caf1cfa29e0e68702037858be75e42dcb95b8e5e2fcb171ce78eb6923"
+      }
+    }
+  },
+  "integrity": {
+    "assetMode": "authentic",
+    "isAuthentic": true,
+    "isStale": false,
+    "reasons": [],
+    "videoPresent": true,
+    "liveVideoHash": "540742f57ffacefadd786349525ee6e9866af10a17c5539a723a971809cfcee3",
+    "liveAudioHash": "84ca110caf1cfa29e0e68702037858be75e42dcb95b8e5e2fcb171ce78eb6923",
+    "sameAudioSubmitted": true,
+    "audioMatchesRuns": true,
+    "videoMatchesManifest": true
+  },
+  "freshRunConfigured": false,
+  "freshRunInFlight": false,
+  "staticHosted": true,
+  "script": {
+    "title": "The Holiday Check-In — Ep. 12",
+    "setting": "Four friends hop on a cozy morning virtual holiday podcast—Maya, Ben, and Priya from their snow-framed home studios, and Luis calling in live from a snowy outdoor holiday market.",
+    "durationSeconds": 57.86,
+    "palette": {
+      "description": "Blue-hour falling snow, warm amber shop windows, modest evergreen wreaths and festive market lights",
+      "swatches": [
+        "#0f1e33",
+        "#1e3a5f",
+        "#d8e9f8",
+        "#f5b041",
+        "#2e6b4e",
+        "#b83b3b"
+      ]
+    },
+    "cast": [
+      {
+        "id": "maya",
+        "name": "Maya",
+        "role": "Podcast host in Studio A; kicks off the holiday prep honesty round.",
+        "voiceModel": "MAI-Voice-2.1",
+        "voiceName": "en-US-Harper:MAI-Voice-2.1",
+        "ssmlStyle": "",
+        "auditionLineIndex": 0,
+        "auditionFile": "media/voices/maya-audition.wav",
+        "color": "#f5b041"
+      },
+      {
+        "id": "ben",
+        "name": "Ben",
+        "role": "Co-host in Studio B; lost his wrapping tape and wants spiced cider.",
+        "voiceModel": "MAI-Voice-2.1",
+        "voiceName": "en-US-Ethan:MAI-Voice-2.1",
+        "ssmlStyle": "",
+        "auditionLineIndex": 1,
+        "auditionFile": "media/voices/ben-audition.wav",
+        "color": "#5dade2"
+      },
+      {
+        "id": "priya",
+        "name": "Priya",
+        "role": "Guest from Fireplace Studio; oven broke before her relatives arrive.",
+        "voiceModel": "MAI-Voice-2.1",
+        "voiceName": "en-US-Olivia:MAI-Voice-2.1",
+        "ssmlStyle": "",
+        "auditionLineIndex": 3,
+        "auditionFile": "media/voices/priya-audition.wav",
+        "color": "#52be80"
+      },
+      {
+        "id": "luis",
+        "name": "Luis",
+        "role": "Live remote correspondent calling in from the freezing downtown holiday market.",
+        "voiceModel": "MAI-Voice-2.1",
+        "voiceName": "en-US-Grant:MAI-Voice-2.1",
+        "ssmlStyle": "",
+        "auditionLineIndex": 4,
+        "auditionFile": "media/voices/luis-audition.wav",
+        "color": "#ec7063"
+      }
+    ],
+    "highlights": {
+      "returningSpeakerExchange": {
+        "label": "Returning-speaker exchange (Maya → Ben → Maya)",
+        "startMs": 850,
+        "endMs": 21383,
+        "turnIds": [
+          "t1",
+          "t2",
+          "t3"
+        ],
+        "description": "Clean opening turn-taking so presenters can check whether Maya’s separated turns (t1 and t3) receive the same anonymous speaker ID."
+      },
+      "noisyPassage": {
+        "label": "Remote snowy holiday market ambience",
+        "startMs": 29479,
+        "endMs": 56963,
+        "turnIds": [
+          "t5",
+          "t6",
+          "t7",
+          "t8"
+        ],
+        "description": "Luis calls in remotely from a snowy outdoor holiday market with winter wind and distant chimes under non-overlapping dialogue to contrast with the clean studio opening."
+      }
+    },
+    "turns": [
+      {
+        "id": "t1",
+        "character": "Maya",
+        "startMs": 850,
+        "endMs": 7426,
+        "ambience": "studio-clean",
+        "shotNote": "Top-Left tile (Maya · Studio A) highlights with gold border and live 12-bar waveform.",
+        "ssmlStyle": "",
+        "text": "Welcome back to the Holiday Check-In! Quick honesty round—how's everyone's holiday prep actually going this week?"
+      },
+      {
+        "id": "t2",
+        "character": "Ben",
+        "startMs": 8006,
+        "endMs": 14766,
+        "ambience": "studio-clean",
+        "shotNote": "Top-Right tile (Ben · Studio B) highlights with sky-blue border and live waveform.",
+        "ssmlStyle": "",
+        "text": "Honestly? Terrible. I bought wrapping paper yesterday, lost the tape, and now I'm just considering gift bags for everyone."
+      },
+      {
+        "id": "t3",
+        "character": "Maya",
+        "startMs": 15346,
+        "endMs": 21383,
+        "ambience": "studio-clean",
+        "shotNote": "Top-Left tile (Maya · Studio A) highlights again—returning speaker across Ben.",
+        "ssmlStyle": "",
+        "text": "Honestly, gift bags are underrated. Priya, tell me you're at least keeping it together over there?"
+      },
+      {
+        "id": "t4",
+        "character": "Priya",
+        "startMs": 21963,
+        "endMs": 28899,
+        "ambience": "studio-clean",
+        "shotNote": "Bottom-Left tile (Priya · Fireplace Studio) highlights with emerald border.",
+        "ssmlStyle": "",
+        "text": "Oh, barely. My oven decided to quit last night, so Christmas dinner might be slow-cooker chili and a lot of confidence."
+      },
+      {
+        "id": "t5",
+        "character": "Luis",
+        "startMs": 29479,
+        "endMs": 36514,
+        "ambience": "holiday-market",
+        "shotNote": "Bottom-Right tile (Luis · LIVE REMOTE) highlights with coral border as header switches to Remote Market Ambience.",
+        "ssmlStyle": "",
+        "text": "Hey everyone, calling in live from the downtown market! It's freezing out here, and the line for hot cider is already around the block."
+      },
+      {
+        "id": "t6",
+        "character": "Ben",
+        "startMs": 37094,
+        "endMs": 42850,
+        "ambience": "holiday-market",
+        "shotNote": "Top-Right tile (Ben · Studio B) highlights while remote market ambience stays softly audible.",
+        "ssmlStyle": "",
+        "text": "Wait, Luis—if you're already in line, can you grab me a spiced cider? I'll pay you back when you thaw out."
+      },
+      {
+        "id": "t7",
+        "character": "Priya",
+        "startMs": 43430,
+        "endMs": 49467,
+        "ambience": "holiday-market",
+        "shotNote": "Bottom-Left tile (Priya · Fireplace Studio) highlights with emerald border.",
+        "ssmlStyle": "",
+        "text": "Forget cider, grab a spare turkey if they have one! My relatives arrive in three hours."
+      },
+      {
+        "id": "t8",
+        "character": "Luis",
+        "startMs": 50047,
+        "endMs": 56963,
+        "ambience": "holiday-market",
+        "shotNote": "Bottom-Right tile (Luis · LIVE REMOTE) closes the episode from the snowy holiday market.",
+        "ssmlStyle": "",
+        "text": "No turkeys out here, Priya, just roasted chestnuts and carolers—I'll bring a bag to save dinner!"
+      }
+    ]
+  },
+  "humanReference": {
+    "isFixture": false,
+    "status": "Reviewed against locked 42.10s reshot native-audio soundtrack (media/holiday-dig-out.mp4)",
+    "reviewedBy": "Max Bush (locked soundtrack timeline review)",
+    "reviewedAt": "2026-12-14T20:26:57.728Z",
+    "notes": "Annotated directly from the locked 57.86s Live 4-Cell Virtual Podcast MP4 (12 independent single-face Fal-Kling-V3-Pro clips: 4 nodding idle loops + 8 lip-synced speaking turns).",
+    "turns": [
+      {
+        "id": "t1",
+        "character": "Maya",
+        "startMs": 850,
+        "endMs": 7426,
+        "spokenText": "Welcome back to the Holiday Check-In! Quick honesty round—how's everyone's holiday prep actually going this week?",
+        "ambience": "studio-clean"
+      },
+      {
+        "id": "t2",
+        "character": "Ben",
+        "startMs": 8006,
+        "endMs": 14766,
+        "spokenText": "Honestly? Terrible. I bought wrapping paper yesterday, lost the tape, and now I'm just considering gift bags for everyone.",
+        "ambience": "studio-clean"
+      },
+      {
+        "id": "t3",
+        "character": "Maya",
+        "startMs": 15346,
+        "endMs": 21383,
+        "spokenText": "Honestly, gift bags are underrated. Priya, tell me you're at least keeping it together over there?",
+        "ambience": "studio-clean"
+      },
+      {
+        "id": "t4",
+        "character": "Priya",
+        "startMs": 21963,
+        "endMs": 28899,
+        "spokenText": "Oh, barely. My oven decided to quit last night, so Christmas dinner might be slow-cooker chili and a lot of confidence.",
+        "ambience": "studio-clean"
+      },
+      {
+        "id": "t5",
+        "character": "Luis",
+        "startMs": 29479,
+        "endMs": 36514,
+        "spokenText": "Hey everyone, calling in live from the downtown market! It's freezing out here, and the line for hot cider is already around the block.",
+        "ambience": "holiday-market"
+      },
+      {
+        "id": "t6",
+        "character": "Ben",
+        "startMs": 37094,
+        "endMs": 42850,
+        "spokenText": "Wait, Luis—if you're already in line, can you grab me a spiced cider? I'll pay you back when you thaw out.",
+        "ambience": "holiday-market"
+      },
+      {
+        "id": "t7",
+        "character": "Priya",
+        "startMs": 43430,
+        "endMs": 49467,
+        "spokenText": "Forget cider, grab a spare turkey if they have one! My relatives arrive in three hours.",
+        "ambience": "holiday-market"
+      },
+      {
+        "id": "t8",
+        "character": "Luis",
+        "startMs": 50047,
+        "endMs": 56963,
+        "spokenText": "No turkeys out here, Priya, just roasted chestnuts and carolers—I'll bring a bag to save dinner!",
+        "ambience": "holiday-market"
+      }
+    ],
+    "sourceVideo": "media/holiday-dig-out.mp4",
+    "durationMs": 42100,
+    "durationSeconds": 57.86
+  },
+  "captures": {
+    "diarizationOff": {
+      "durationMilliseconds": 57880,
+      "combinedPhrases": [
+        {
+          "text": "Welcome back to the holiday check-in. Quick honesty round, how's everyone's holiday prep actually going this week?\nHonestly? Terrible. I bought wrapping paper yesterday, lost the tape, and now I'm just considering gift bags for everyone.\nHonestly, gift bags are underrated. Priya, tell me you're at least keeping it together over there?\nOh, barely. My oven decided to quit last night, so Christmas dinner might be slowscooker chili and a lot of confidence.\nHey everyone, calling in live from the downtown market. It's freezing out here, and the line for hot cider is already around the block. Wait, Luce, if you're already in line, can you grab me a spiced cider? I'll pay you back when you thaw out.\nForget cider, grab a spare turkey if they have one. My relatives arrive in 3 hours.\nNo turkeys out here, Priya, just roasted chestnuts and carolers. I'll bring a bag to save dinner."
+        }
+      ],
+      "phrases": [
+        {
+          "offsetMilliseconds": 0,
+          "durationMilliseconds": 57880,
+          "text": "Welcome back to the holiday check-in. Quick honesty round, how's everyone's holiday prep actually going this week?\nHonestly? Terrible. I bought wrapping paper yesterday, lost the tape, and now I'm just considering gift bags for everyone.\nHonestly, gift bags are underrated. Priya, tell me you're at least keeping it together over there?\nOh, barely. My oven decided to quit last night, so Christmas dinner might be slowscooker chili and a lot of confidence.\nHey everyone, calling in live from the downtown market. It's freezing out here, and the line for hot cider is already around the block. Wait, Luce, if you're already in line, can you grab me a spiced cider? I'll pay you back when you thaw out.\nForget cider, grab a spare turkey if they have one. My relatives arrive in 3 hours.\nNo turkeys out here, Priya, just roasted chestnuts and carolers. I'll bring a bag to save dinner.",
+          "locale": "en",
+          "confidence": 0
+        }
+      ]
+    },
+    "diarizationOn": {
+      "durationMilliseconds": 57880,
+      "combinedPhrases": [
+        {
+          "text": "Welcome back to the holiday check-in. Quick honesty round, how's everyone's holiday prep actually going this week?\nHonestly? Terrible. I bought wrapping paper yesterday, lost the tape, and now I'm just considering gift bags for everyone.\nHonestly, gift bags are underrated. Priya, tell me you're at least keeping it together over there?\nOh, barely. My oven decided to quit last night, so Christmas dinner might be slowscooker chili and a lot of confidence.\nHey everyone, calling in live from the downtown market. It's freezing out here, and the line for hot cider is already around the block. Wait, Luce, if you're already in line, can you grab me a spiced cider? I'll pay you back when you thaw out.\nForget cider, grab a spare turkey if they have one. My relatives arrive in 3 hours.\nNo turkeys out here, Priya, just roasted chestnuts and carolers. I'll bring a bag to save dinner."
+        }
+      ],
+      "phrases": [
+        {
+          "speaker": 0,
+          "offsetMilliseconds": 1120,
+          "durationMilliseconds": 6120,
+          "text": "Welcome back to the holiday check-in. Quick honesty round, how's everyone's holiday prep actually going this week?",
+          "locale": "en",
+          "confidence": 0
+        },
+        {
+          "speaker": 1,
+          "offsetMilliseconds": 8840,
+          "durationMilliseconds": 5960,
+          "text": "Honestly? Terrible. I bought wrapping paper yesterday, lost the tape, and now I'm just considering gift bags for everyone.",
+          "locale": "en",
+          "confidence": 0
+        },
+        {
+          "speaker": 2,
+          "offsetMilliseconds": 16800,
+          "durationMilliseconds": 4585,
+          "text": "Honestly, gift bags are underrated. Priya, tell me you're at least keeping it together over there?",
+          "locale": "en",
+          "confidence": 0
+        },
+        {
+          "speaker": 0,
+          "offsetMilliseconds": 22145,
+          "durationMilliseconds": 6600,
+          "text": "Oh, barely. My oven decided to quit last night, so Christmas dinner might be slowscooker chili and a lot of confidence.",
+          "locale": "en",
+          "confidence": 0
+        },
+        {
+          "speaker": 1,
+          "offsetMilliseconds": 30185,
+          "durationMilliseconds": 12505,
+          "text": "Hey everyone, calling in live from the downtown market. It's freezing out here, and the line for hot cider is already around the block. Wait, Luce, if you're already in line, can you grab me a spiced cider? I'll pay you back when you thaw out.",
+          "locale": "en",
+          "confidence": 0
+        },
+        {
+          "speaker": 0,
+          "offsetMilliseconds": 44891,
+          "durationMilliseconds": 4520,
+          "text": "Forget cider, grab a spare turkey if they have one. My relatives arrive in 3 hours.",
+          "locale": "en",
+          "confidence": 0
+        },
+        {
+          "speaker": 3,
+          "offsetMilliseconds": 51691,
+          "durationMilliseconds": 5239,
+          "text": "No turkeys out here, Priya, just roasted chestnuts and carolers. I'll bring a bag to save dinner.",
+          "locale": "en",
+          "confidence": 0
+        }
+      ]
+    }
+  }
+}

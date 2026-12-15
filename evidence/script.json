@@ -1,0 +1,169 @@
+{
+  "title": "The Holiday Check-In — Ep. 12",
+  "setting": "Four friends hop on a cozy morning virtual holiday podcast—Maya, Ben, and Priya from their snow-framed home studios, and Luis calling in live from a snowy outdoor holiday market.",
+  "durationSeconds": 57.86,
+  "palette": {
+    "description": "Blue-hour falling snow, warm amber shop windows, modest evergreen wreaths and festive market lights",
+    "swatches": [
+      "#0f1e33",
+      "#1e3a5f",
+      "#d8e9f8",
+      "#f5b041",
+      "#2e6b4e",
+      "#b83b3b"
+    ]
+  },
+  "cast": [
+    {
+      "id": "maya",
+      "name": "Maya",
+      "role": "Podcast host in Studio A; kicks off the holiday prep honesty round.",
+      "voiceModel": "MAI-Voice-2.1",
+      "voiceName": "en-US-Harper:MAI-Voice-2.1",
+      "ssmlStyle": "",
+      "auditionLineIndex": 0,
+      "auditionFile": "media/voices/maya-audition.wav",
+      "color": "#f5b041"
+    },
+    {
+      "id": "ben",
+      "name": "Ben",
+      "role": "Co-host in Studio B; lost his wrapping tape and wants spiced cider.",
+      "voiceModel": "MAI-Voice-2.1",
+      "voiceName": "en-US-Ethan:MAI-Voice-2.1",
+      "ssmlStyle": "",
+      "auditionLineIndex": 1,
+      "auditionFile": "media/voices/ben-audition.wav",
+      "color": "#5dade2"
+    },
+    {
+      "id": "priya",
+      "name": "Priya",
+      "role": "Guest from Fireplace Studio; oven broke before her relatives arrive.",
+      "voiceModel": "MAI-Voice-2.1",
+      "voiceName": "en-US-Olivia:MAI-Voice-2.1",
+      "ssmlStyle": "",
+      "auditionLineIndex": 3,
+      "auditionFile": "media/voices/priya-audition.wav",
+      "color": "#52be80"
+    },
+    {
+      "id": "luis",
+      "name": "Luis",
+      "role": "Live remote correspondent calling in from the freezing downtown holiday market.",
+      "voiceModel": "MAI-Voice-2.1",
+      "voiceName": "en-US-Grant:MAI-Voice-2.1",
+      "ssmlStyle": "",
+      "auditionLineIndex": 4,
+      "auditionFile": "media/voices/luis-audition.wav",
+      "color": "#ec7063"
+    }
+  ],
+  "highlights": {
+    "returningSpeakerExchange": {
+      "label": "Returning-speaker exchange (Maya → Ben → Maya)",
+      "startMs": 850,
+      "endMs": 21383,
+      "turnIds": [
+        "t1",
+        "t2",
+        "t3"
+      ],
+      "description": "Clean opening turn-taking so presenters can check whether Maya’s separated turns (t1 and t3) receive the same anonymous speaker ID."
+    },
+    "noisyPassage": {
+      "label": "Remote snowy holiday market ambience",
+      "startMs": 29479,
+      "endMs": 56963,
+      "turnIds": [
+        "t5",
+        "t6",
+        "t7",
+        "t8"
+      ],
+      "description": "Luis calls in remotely from a snowy outdoor holiday market with winter wind and distant chimes under non-overlapping dialogue to contrast with the clean studio opening."
+    }
+  },
+  "turns": [
+    {
+      "id": "t1",
+      "character": "Maya",
+      "startMs": 850,
+      "endMs": 7426,
+      "ambience": "studio-clean",
+      "shotNote": "Top-Left tile (Maya · Studio A) highlights with gold border and live 12-bar waveform.",
+      "ssmlStyle": "",
+      "text": "Welcome back to the Holiday Check-In! Quick honesty round—how's everyone's holiday prep actually going this week?"
+    },
+    {
+      "id": "t2",
+      "character": "Ben",
+      "startMs": 8006,
+      "endMs": 14766,
+      "ambience": "studio-clean",
+      "shotNote": "Top-Right tile (Ben · Studio B) highlights with sky-blue border and live waveform.",
+      "ssmlStyle": "",
+      "text": "Honestly? Terrible. I bought wrapping paper yesterday, lost the tape, and now I'm just considering gift bags for everyone."
+    },
+    {
+      "id": "t3",
+      "character": "Maya",
+      "startMs": 15346,
+      "endMs": 21383,
+      "ambience": "studio-clean",
+      "shotNote": "Top-Left tile (Maya · Studio A) highlights again—returning speaker across Ben.",
+      "ssmlStyle": "",
+      "text": "Honestly, gift bags are underrated. Priya, tell me you're at least keeping it together over there?"
+    },
+    {
+      "id": "t4",
+      "character": "Priya",
+      "startMs": 21963,
+      "endMs": 28899,
+      "ambience": "studio-clean",
+      "shotNote": "Bottom-Left tile (Priya · Fireplace Studio) highlights with emerald border.",
+      "ssmlStyle": "",
+      "text": "Oh, barely. My oven decided to quit last night, so Christmas dinner might be slow-cooker chili and a lot of confidence."
+    },
+    {
+      "id": "t5",
+      "character": "Luis",
+      "startMs": 29479,
+      "endMs": 36514,
+      "ambience": "holiday-market",
+      "shotNote": "Bottom-Right tile (Luis · LIVE REMOTE) highlights with coral border as header switches to Remote Market Ambience.",
+      "ssmlStyle": "",
+      "text": "Hey everyone, calling in live from the downtown market! It's freezing out here, and the line for hot cider is already around the block."
+    },
+    {
+      "id": "t6",
+      "character": "Ben",
+      "startMs": 37094,
+      "endMs": 42850,
+      "ambience": "holiday-market",
+      "shotNote": "Top-Right tile (Ben · Studio B) highlights while remote market ambience stays softly audible.",
+      "ssmlStyle": "",
+      "text": "Wait, Luis—if you're already in line, can you grab me a spiced cider? I'll pay you back when you thaw out."
+    },
+    {
+      "id": "t7",
+      "character": "Priya",
+      "startMs": 43430,
+      "endMs": 49467,
+      "ambience": "holiday-market",
+      "shotNote": "Bottom-Left tile (Priya · Fireplace Studio) highlights with emerald border.",
+      "ssmlStyle": "",
+      "text": "Forget cider, grab a spare turkey if they have one! My relatives arrive in three hours."
+    },
+    {
+      "id": "t8",
+      "character": "Luis",
+      "startMs": 50047,
+      "endMs": 56963,
+      "ambience": "holiday-market",
+      "shotNote": "Bottom-Right tile (Luis · LIVE REMOTE) closes the episode from the snowy holiday market.",
+      "ssmlStyle": "",
+      "text": "No turkeys out here, Priya, just roasted chestnuts and carolers—I'll bring a bag to save dinner!"
+    }
+  ]
+}

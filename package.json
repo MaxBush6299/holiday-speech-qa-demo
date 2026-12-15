@@ -1,0 +1,17 @@
+{
+  "name": "the-great-holiday-dig-out",
+  "version": "1.0.0",
+  "description": "Presenter-friendly web app demonstrating MAI-Voice-2.1 TTS, MAI-Transcribe-2 STT, and speaker diarization.",
+  "type": "module",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "dev:fixtures": "node scripts/generate-dev-fixtures.mjs",
+    "verify": "node scripts/verify-manifest.mjs",
+    "synthesize": "node scripts/synthesize-voices.mjs",
+    "capture": "node scripts/capture-transcriptions.mjs",
+    "build:pages": "node scripts/build-pages.mjs"
+  }
+}

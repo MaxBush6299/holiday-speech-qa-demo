@@ -1,0 +1,66 @@
+{
+  "durationMilliseconds": 57880,
+  "combinedPhrases": [
+    {
+      "text": "Welcome back to the holiday check-in. Quick honesty round, how's everyone's holiday prep actually going this week?\nHonestly? Terrible. I bought wrapping paper yesterday, lost the tape, and now I'm just considering gift bags for everyone.\nHonestly, gift bags are underrated. Priya, tell me you're at least keeping it together over there?\nOh, barely. My oven decided to quit last night, so Christmas dinner might be slowscooker chili and a lot of confidence.\nHey everyone, calling in live from the downtown market. It's freezing out here, and the line for hot cider is already around the block. Wait, Luce, if you're already in line, can you grab me a spiced cider? I'll pay you back when you thaw out.\nForget cider, grab a spare turkey if they have one. My relatives arrive in 3 hours.\nNo turkeys out here, Priya, just roasted chestnuts and carolers. I'll bring a bag to save dinner."
+    }
+  ],
+  "phrases": [
+    {
+      "speaker": 0,
+      "offsetMilliseconds": 1120,
+      "durationMilliseconds": 6120,
+      "text": "Welcome back to the holiday check-in. Quick honesty round, how's everyone's holiday prep actually going this week?",
+      "locale": "en",
+      "confidence": 0
+    },
+    {
+      "speaker": 1,
+      "offsetMilliseconds": 8840,
+      "durationMilliseconds": 5960,
+      "text": "Honestly? Terrible. I bought wrapping paper yesterday, lost the tape, and now I'm just considering gift bags for everyone.",
+      "locale": "en",
+      "confidence": 0
+    },
+    {
+      "speaker": 2,
+      "offsetMilliseconds": 16800,
+      "durationMilliseconds": 4585,
+      "text": "Honestly, gift bags are underrated. Priya, tell me you're at least keeping it together over there?",
+      "locale": "en",
+      "confidence": 0
+    },
+    {
+      "speaker": 0,
+      "offsetMilliseconds": 22145,
+      "durationMilliseconds": 6600,
+      "text": "Oh, barely. My oven decided to quit last night, so Christmas dinner might be slowscooker chili and a lot of confidence.",
+      "locale": "en",
+      "confidence": 0
+    },
+    {
+      "speaker": 1,
+      "offsetMilliseconds": 30185,
+      "durationMilliseconds": 12505,
+      "text": "Hey everyone, calling in live from the downtown market. It's freezing out here, and the line for hot cider is already around the block. Wait, Luce, if you're already in line, can you grab me a spiced cider? I'll pay you back when you thaw out.",
+      "locale": "en",
+      "confidence": 0
+    },
+    {
+      "speaker": 0,
+      "offsetMilliseconds": 44891,
+      "durationMilliseconds": 4520,
+      "text": "Forget cider, grab a spare turkey if they have one. My relatives arrive in 3 hours.",
+      "locale": "en",
+      "confidence": 0
+    },
+    {
+      "speaker": 3,
+      "offsetMilliseconds": 51691,
+      "durationMilliseconds": 5239,
+      "text": "No turkeys out here, Priya, just roasted chestnuts and carolers. I'll bring a bag to save dinner.",
+      "locale": "en",
+      "confidence": 0
+    }
+  ]
+}

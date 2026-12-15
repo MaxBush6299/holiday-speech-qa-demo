@@ -1,0 +1,76 @@
+{
+  "isFixture": false,
+  "status": "Reviewed against locked 42.10s reshot native-audio soundtrack (media/holiday-dig-out.mp4)",
+  "reviewedBy": "Max Bush (locked soundtrack timeline review)",
+  "reviewedAt": "2026-12-14T20:26:57.728Z",
+  "notes": "Annotated directly from the locked 57.86s Live 4-Cell Virtual Podcast MP4 (12 independent single-face Fal-Kling-V3-Pro clips: 4 nodding idle loops + 8 lip-synced speaking turns).",
+  "turns": [
+    {
+      "id": "t1",
+      "character": "Maya",
+      "startMs": 850,
+      "endMs": 7426,
+      "spokenText": "Welcome back to the Holiday Check-In! Quick honesty round—how's everyone's holiday prep actually going this week?",
+      "ambience": "studio-clean"
+    },
+    {
+      "id": "t2",
+      "character": "Ben",
+      "startMs": 8006,
+      "endMs": 14766,
+      "spokenText": "Honestly? Terrible. I bought wrapping paper yesterday, lost the tape, and now I'm just considering gift bags for everyone.",
+      "ambience": "studio-clean"
+    },
+    {
+      "id": "t3",
+      "character": "Maya",
+      "startMs": 15346,
+      "endMs": 21383,
+      "spokenText": "Honestly, gift bags are underrated. Priya, tell me you're at least keeping it together over there?",
+      "ambience": "studio-clean"
+    },
+    {
+      "id": "t4",
+      "character": "Priya",
+      "startMs": 21963,
+      "endMs": 28899,
+      "spokenText": "Oh, barely. My oven decided to quit last night, so Christmas dinner might be slow-cooker chili and a lot of confidence.",
+      "ambience": "studio-clean"
+    },
+    {
+      "id": "t5",
+      "character": "Luis",
+      "startMs": 29479,
+      "endMs": 36514,
+      "spokenText": "Hey everyone, calling in live from the downtown market! It's freezing out here, and the line for hot cider is already around the block.",
+      "ambience": "holiday-market"
+    },
+    {
+      "id": "t6",
+      "character": "Ben",
+      "startMs": 37094,
+      "endMs": 42850,
+      "spokenText": "Wait, Luis—if you're already in line, can you grab me a spiced cider? I'll pay you back when you thaw out.",
+      "ambience": "holiday-market"
+    },
+    {
+      "id": "t7",
+      "character": "Priya",
+      "startMs": 43430,
+      "endMs": 49467,
+      "spokenText": "Forget cider, grab a spare turkey if they have one! My relatives arrive in three hours.",
+      "ambience": "holiday-market"
+    },
+    {
+      "id": "t8",
+      "character": "Luis",
+      "startMs": 50047,
+      "endMs": 56963,
+      "spokenText": "No turkeys out here, Priya, just roasted chestnuts and carolers—I'll bring a bag to save dinner!",
+      "ambience": "holiday-market"
+    }
+  ],
+  "sourceVideo": "media/holiday-dig-out.mp4",
+  "durationMs": 42100,
+  "durationSeconds": 57.86
+}

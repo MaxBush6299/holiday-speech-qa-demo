@@ -1,0 +1,42 @@
+{
+  "schemaVersion": "1.0",
+  "assetMode": "authentic",
+  "fixtureNotice": null,
+  "video": {
+    "path": "media/holiday-dig-out.mp4",
+    "present": true,
+    "sha256": "540742f57ffacefadd786349525ee6e9866af10a17c5539a723a971809cfcee3",
+    "visualTool": "MAI-Image-2.7-Flash + Fal-Kling-V3-Pro (4-Cell Live Podcast)",
+    "durationSeconds": 57.86
+  },
+  "extractedAudio": {
+    "path": "media/extracted-soundtrack.wav",
+    "format": "WAV PCM 16-bit mono 16kHz",
+    "sha256": "84ca110caf1cfa29e0e68702037858be75e42dcb95b8e5e2fcb171ce78eb6923",
+    "extractionCommand": "ffmpeg -y -i media/holiday-dig-out.mp4 -vn -ac 1 -ar 16000 -c:a pcm_s16le media/extracted-soundtrack.wav"
+  },
+  "runs": {
+    "diarizationOff": {
+      "label": "Run A — Diarization Off",
+      "file": "evidence/capture-diarization-off.json",
+      "isFixture": false,
+      "model": "MAI-Transcribe-2",
+      "enhancedModeEnabled": true,
+      "diarizationEnabled": false,
+      "apiVersion": "2025-10-15",
+      "captureDate": "2026-12-14T22:15:39.508Z",
+      "submittedAudioSha256": "84ca110caf1cfa29e0e68702037858be75e42dcb95b8e5e2fcb171ce78eb6923"
+    },
+    "diarizationOn": {
+      "label": "Run B — Diarization On",
+      "file": "evidence/capture-diarization-on.json",
+      "isFixture": false,
+      "model": "MAI-Transcribe-2",
+      "enhancedModeEnabled": true,
+      "diarizationEnabled": true,
+      "apiVersion": "2025-10-15",
+      "captureDate": "2026-12-14T22:15:41.721Z",
+      "submittedAudioSha256": "84ca110caf1cfa29e0e68702037858be75e42dcb95b8e5e2fcb171ce78eb6923"
+    }
+  }
+}
