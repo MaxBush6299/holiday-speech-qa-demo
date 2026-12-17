@@ -60,7 +60,7 @@ button { cursor: pointer; }
   margin: 0 auto;
   padding: 0 28px;
   display: grid;
-  grid-template-columns: minmax(220px, 1fr) auto auto;
+  grid-template-columns: minmax(220px, 1fr) auto;
   align-items: stretch;
   gap: 24px;
 }
@@ -135,13 +135,6 @@ button { cursor: pointer; }
   bottom: -1px;
   height: 3px;
   background: var(--active);
-}
-
-.status-pills {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  flex-wrap: wrap;
 }
 
 /* Editorial Pills */

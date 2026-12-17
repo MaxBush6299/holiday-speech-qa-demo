@@ -206,25 +206,8 @@ function syncPlayerUI() {
 }
 
 function renderHeaderAndBanner() {
-  const { integrity, manifest, freshRunConfigured } = state.bundle;
-  const pills = document.getElementById('header-pills');
+  const { integrity, manifest } = state.bundle;
   const banner = document.getElementById('global-banner');
-
-  const pillList = [];
-  if (integrity.isAuthentic) {
-    pillList.push(`<span class="pill pill-authentic">Recorded playback: Authentic</span>`);
-  } else {
-    pillList.push(`<span class="pill pill-fixture">Stage 1: Development Fixtures</span>`);
-  }
-  if (integrity.isStale) {
-    pillList.push(`<span class="pill pill-stale">Stale capture</span>`);
-  }
-  pillList.push(
-    freshRunConfigured
-      ? `<span class="pill pill-fresh">Fresh run: Ready</span>`
-      : `<span class="pill">Fresh run: Optional (No Azure key)</span>`
-  );
-  pills.innerHTML = pillList.join('');
 
   if (integrity.isStale) {
     banner.hidden = false;
